@@ -4,7 +4,7 @@ import pandas as pd
 train = pd.read_csv("data/train_test.csv")
 val = pd.read_csv("data/validation.csv")
 dec = pd.read_csv("data/december_chart_inputs.csv")
-
+print(train.isnull().sum(),val.isnull(),dec.isnull())
 # Convert date column to datetime
 train["date"] = pd.to_datetime(train["date"])
 val["date"] = pd.to_datetime(val["date"])
